@@ -1,1 +1,1 @@
-# blood-cells-cancer-image-classification
+# Blood Cells Cancer Image Classification
